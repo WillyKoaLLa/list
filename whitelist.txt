@@ -1,7 +1,6 @@
 1drv.com
 5231.xg4ken.com
 7eer.net
-@@||pool.ntp.org^
 @@||3dgo.app^
 @@||5z-2b6b7616f94640c2840d1841e1ac24c3.ecs.us-east-1.on.aws^
 @@||9to5mac.com^
@@ -443,6 +442,7 @@
 @@||pinterest.com^
 @@||pixelflare.cc^
 @@||pndsn.com^
+@@||pool.ntp.org^
 @@||posit.com^
 @@||powy.energy^
 @@||prenatal.com^
@@ -680,6 +680,7 @@ akamaitechnologies.com
 akamaized.net
 all.ddnskey.com
 alogs.umengcloud.com
+alt5-mtalk.google.com
 amazonaws.com
 amplify.outbrain.com
 amzdigitaldownloads.edgesuite.net
@@ -808,6 +809,7 @@ clicks.emails.n26.com
 clicks.satispay.com
 client.cardinaltrusted.com
 clientconfig.passport.net
+clients4.google.com
 clientside.datakojak.com
 clk.tradedoubler.com
 cloud.acrobat.com
@@ -952,6 +954,7 @@ go.redirectingat.com
 go.skimresources.com
 go2jump.org
 goo.gl
+google.com
 googleapis.com
 gopjn.com
 goto-target-com.customtraffic.impactradius.com
@@ -989,6 +992,7 @@ images.icecat.biz
 images.pluto.tv
 images.tgtg.ninja
 imagesak.secureserver.net
+imap.gmail.com
 img-cache.net
 img.vidible.tv
 imgix.net
@@ -1064,6 +1068,7 @@ mqtt-mini.facebook.com
 mr.comingsoon.it
 msedge.b.tlu.dl.delivery.mp.microsoft.com
 msftncsi.com
+mtalk.google.com
 munchkin.marketo.net
 my.microsoftpersonalcontent.com
 my.plexapp.com
@@ -1116,6 +1121,7 @@ pixel.nymag.com
 placehold.it
 placeholdit.imgix.net
 platform.twitter.com
+play.google.com
 players.brightcove.net
 players.pluto.tv
 pokeapi.co
@@ -1234,6 +1240,7 @@ themoviedb.com
 thetvdb.com
 threat.api.mcafee.com
 time.android.com
+time.google.com
 tinkeringpete.blogspot.com
 tinyurl.com
 title.auth.xboxlive.com
