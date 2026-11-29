@@ -44,7 +44,6 @@
 @@||api.onesignal.com^
 @@||api.tech.fan.vwapps.run^
 @@||apolloautomation.com^
-@@||app-analytics-services.com^
 @@||app-measurement.com^
 @@||app.consentmo.com^
 @@||app.orderediting.com^
@@ -122,6 +121,7 @@
 @@||cdn.paypal.dev.cjmadobe.com^
 @@||cdn.preciso.net^
 @@||cdn.seap.fan.vwapps.run^
+@@||cdn.smart-digital-solutions.com^
 @@||cdn.tagcommander.com^
 @@||cdn.tangoo.it^
 @@||cdn.webquality.it^
@@ -298,7 +298,6 @@
 @@||imgwinday-rewarding.windtre.it^
 @@||immobiliare.it^
 @@||in.cuebiq.com^
-@@||ingestion.webanalytics.italia.it^
 @@||instant.so^
 @@||intel.com^
 @@||intercom.io^
@@ -526,6 +525,7 @@
 @@||skype.com^
 @@||smartclip.net^
 @@||smartscreen.microsoft.com^
+@@||smetric.volkswagen.com^
 @@||smetrics.unipolsai.it^
 @@||snapkit.com^
 @@||sorgenia.it^
@@ -631,8 +631,8 @@
 @@||www.fully-kiosk.com^
 @@||www.gomme-auto.it^
 @@||www.instagram.com^
+@@||www.kasanova.com^
 @@||www.lecoq.srl^
-@@||www.linkedin.com^
 @@||www.mybrt.it^
 @@||www.oliocentonze.com^
 @@||www.ovs.it^
@@ -641,8 +641,8 @@
 @@||www.quadlockcase.eu^
 @@||www.ricambialo.com^
 @@||www.securitytrfx.com^
+@@||www.simoniracing.com^
 @@||www.tellows.it^
-@@||www.terranovastyle.com^
 @@||www.volkswagen.com^
 @@||www.volkswagen.it^
 @@||x.com^
@@ -688,7 +688,6 @@ amzn.com
 amzn.to
 an1.asusappnw.com
 analisi.provincia.padova.it
-analytics.apis.mcafee.com
 anrdoezrs.net
 anydesk.my.salesforce-scrt.com
 api-eu.mixpanel.com
@@ -742,7 +741,6 @@ audio-prod.cdnilpost.com
 authorisation.api.bunnings.com.au
 avantlink.com
 avty.xboxlive.com
-awa-eucn1-1.advanced-web-analytics.com
 aws-de-prod-logs.eu-central-1.log.aliyuncs.com
 ax.phobos.apple.com.edgesuite.net
 aziendazero.my.salesforce-scrt.com
@@ -783,13 +781,11 @@ cdn.evgnet.com
 cdn.eye-able.com
 cdn.fbsbx.com
 cdn.leadinfo.net
-cdn.liftoff-creatives.io
 cdn.openshareweb.com
 cdn.optimizely.com
 cdn.pushloop.io
 cdn.raffle.ai
 cdn.ravelin.net
-cdn.taboola.com
 cdn.treasuredata.com
 cdn.vidible.tv
 cdn1.smartadserver.com
@@ -805,24 +801,18 @@ chat.supportbox.cz
 checkappexec.microsoft.com
 city-news.it
 citynews-padovaoggi.video-ad.stgy.ovh
-cj.com
-cj.dotomi.com
 cl.canva.com
 clevertap-prod.com
 click.contatti.servizicliente.it
 click.email.bbva.it
-click.linksynergy.com
 clicks.emails.n26.com
 clicks.satispay.com
-clickserve.cc-dt.com
-clickserve.dartsearch.net
 client.cardinaltrusted.com
 clientconfig.passport.net
 clientside.datakojak.com
 clk.tradedoubler.com
 cloud.acrobat.com
 cloud.wpscdn.com
-cm.g.doubleclick.net
 cognito-identity.us-east-1.amazonaws.com
 collect.tealiumiq.com
 collections.mp.microsoft.com
@@ -830,7 +820,6 @@ collector.clue.run
 com-amazon-amazonuk.triggers-v1.prod.mobile.weblab.a2z.com
 commission-junction.com
 comune.trento.it
-connect.facebook.net
 connectivity-test.static.microsoft
 connectivitycheck.android.com
 connectivitycheck.gstatic.com
@@ -885,7 +874,6 @@ dl.dropbox.com
 dl.dropboxusercontent.com
 dns.msftncsi.com
 dolomitienergiaholdingspa.data.adobedc.net
-doubleclick.net
 download.sonarr.tv
 dp-rsm-prod.amazon.com
 dpbolvw.net
@@ -917,7 +905,6 @@ events.gfe.nvidia.com
 events.mapbox.com
 eventtracking-eu1.hubapi.com
 evyy.net
-exchange.mediavine.com
 external.citynews.it
 f1.media.brightcove.com
 facebook.com
@@ -941,7 +928,6 @@ fpt.microsoft.com
 fraud-api.dyneti.com
 fritz-regex-app.k8s.eu.codecreationlabs.cloud
 g.live.com
-gan.doubleclick.net
 gate.centrico.tech
 gateway-eu.oneplus.net
 gateway-outlook.bingviz.com
@@ -967,7 +953,6 @@ go.redirectingat.com
 go.skimresources.com
 go2jump.org
 goo.gl
-google-analytics.com
 googleapis.com
 gopjn.com
 goto-target-com.customtraffic.impactradius.com
@@ -1016,7 +1001,6 @@ instagram.com
 instantmessaging-pa.googleapis.com
 intercom.help
 intercom.io
-internal-analytics.odoo.com
 ip1.dynupdate.no-ip.com
 ipapi.co
 ipcast1.dynupdate.no-ip.com
@@ -1130,16 +1114,11 @@ pgl.yoyo.org
 pienissimo.pro
 pings.conviva.com
 pixel.nymag.com
-pjatr.com
-pjtra.com
 placehold.it
 placeholdit.imgix.net
 platform.twitter.com
 players.brightcove.net
 players.pluto.tv
-pntra.com
-pntrac.com
-pntrack.com
 pokeapi.co
 pricelist.skype.com
 privacyportal-de.onetrust.com
@@ -1154,10 +1133,8 @@ pubsub.plex.bz
 pubsub.plex.tv
 pubsub.pubnub.com
 push.services.mozilla.com
-px.ads.linkedin.com
 pxl.matycube.net
 qcf.stripocdnplugin.email
-qksrv.net
 qrto.org
 query.atidevs.com
 r.mailin.fr
@@ -1169,8 +1146,6 @@ redeem.rewardlink.com
 redirect.at
 redirect.viglink.com
 redirectingat.com
-region1.app-analytics-services-att.com
-region1.google-analytics.com
 rendering-images.inxshare.de
 res-1.public.onecdn.static.microsoft
 res.cloudinary.com
@@ -1210,7 +1185,6 @@ services.meteored.com
 services.sonarr.tv
 sessions.bugsnag.com
 shareaholic.com
-shareasale-analytics.com
 shareasale.com
 silo.pluto.tv
 siloh.pluto.tv
@@ -1225,7 +1199,6 @@ sp.booking.com
 spclient.wg.spotify.com
 spov-ring-fallback.msedge.net
 sqs.us-east-1.amazonaws.com
-ssl.google-analytics.com
 ssl.p.jwpcdn.com
 sstats.adobe.com
 staging.plex.tv
@@ -1275,7 +1248,6 @@ token.safebrowsing.apple
 tour360.getrix.it
 toyotaeuropetoyglobalprod.112.2o7.net
 trace.mshopbugsnag.irm.amazon.dev
-track.adform.net
 track.webgains.com
 trackingimg.narvar.com
 tradetracker.net
@@ -1295,14 +1267,12 @@ ulss6.cdn.webquality.it
 unagi-eu.amazon.com
 unagi-na.amazon.com
 unagi.amazon.it
-unified.adsafeprotected.com
 upgrade.scdn.com
 us-east-1.amazonaws.com
 userstats.xboxlive.com
 v.firebog.net
 v4.api.ipinfo.io
 v6.api.ipinfo.io
-vast.doubleverify.com
 vector.smb.citynews.ovh
 videos.vidible.tv
 vidtech.cbsinteractive.com
@@ -1336,7 +1306,6 @@ www.avantlink.com
 www.bfast.com
 www.bit.ly
 www.cc-dt.com
-www.cj.com
 www.comet.it
 www.dataplicity.com
 www.doubleclick.net
@@ -1346,7 +1315,6 @@ www.emailimagecdn4htg.com
 www.emjcd.com
 www.everestgrp.com
 www.evyy.net
-www.google-analytics.com
 www.googleapis.com
 www.googletagmanager.com
 www.googletagservices.com
