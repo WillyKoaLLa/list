@@ -622,7 +622,7 @@
 @@||www.chioggianotizie.it^
 @@||www.comune.marsala.tp.it^
 @@||www.comunicazione.va^
-@@||www.cybex-online.com^
+@@||cybex-online.com^
 @@||www.dhl.com^
 @@||www.electroyou.it^
 @@||www.facebook.com^
