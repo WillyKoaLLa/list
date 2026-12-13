@@ -162,6 +162,7 @@
 @@||criteo.com^
 @@||crsend.com^
 @@||ct1.cloudfront.crowd-umlaut.com^
+@@||cybex-online.com^
 @@||d.la11-core1.sfdc-yzvdd4.salesforceliveagent.com^
 @@||d8c14d4960ca.edge.sdk.awswaf.com^
 @@||dam-braodcast.com^
@@ -363,6 +364,7 @@
 @@||medallia2.map.fastly.net^
 @@||media.oneweb.mercedes-benz.com^
 @@||media.weicola.it^
+@@||mediadatafactory.musvc3.net^
 @@||medialabtc.it^
 @@||mediaset.it^
 @@||meethue.com^
@@ -622,7 +624,6 @@
 @@||www.chioggianotizie.it^
 @@||www.comune.marsala.tp.it^
 @@||www.comunicazione.va^
-@@||cybex-online.com^
 @@||www.dhl.com^
 @@||www.electroyou.it^
 @@||www.facebook.com^
