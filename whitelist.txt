@@ -256,6 +256,7 @@
 @@||gioiellidivalenza.com^
 @@||github.com^
 @@||glauco.it^
+@@||google.qualtrics.com^
 @@||googleapis.com^
 @@||googleusercontent.com^
 @@||googlevideo.com^
@@ -272,6 +273,7 @@
 @@||here.com^
 @@||hirose.com^
 @@||hmxmedia.com^
+@@||homebrewserver.club^
 @@||homey.app^
 @@||hs-sites-eu1.com^
 @@||hsforms.net^
@@ -309,6 +311,7 @@
 @@||it.e-mossa.eu^
 @@||it.lgeapi.com^
 @@||it.nextlgsdp.com^
+@@||it.tyrereviews.com^
 @@||italotreno.com^
 @@||italotreno.it^
 @@||iubenda.com^
@@ -537,6 +540,7 @@
 @@||stbm.it^
 @@||steampowered.com^
 @@||stncdn.it^
+@@||store.10gtek.com^
 @@||stradivarius-itit.backend.verbolia.com^
 @@||stroilioro.com^
 @@||suedtirol.live^
@@ -618,9 +622,11 @@
 @@||wk-cdn.it^
 @@||wpad.work^
 @@||wsrv.3dprinterfiles.com^
+@@||www.10gtek.com^
 @@||www.alperia.eu^
 @@||www.bancadiasti.it^
 @@||www.beps.it^
+@@||www.bernardi.srl^
 @@||www.chioggianotizie.it^
 @@||www.comune.marsala.tp.it^
 @@||www.comunicazione.va^
@@ -644,6 +650,7 @@
 @@||www.securitytrfx.com^
 @@||www.simoniracing.com^
 @@||www.tellows.it^
+@@||www.tyrereviews.com^
 @@||www.volkswagen.com^
 @@||www.volkswagen.it^
 @@||x.com^
